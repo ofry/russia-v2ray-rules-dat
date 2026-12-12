@@ -1,0 +1,8 @@
+{
+  "built_at_utc": "2026-12-12T18:13:21Z",
+  "v2fly_domain_list_community_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+  "domain_list_custom_commit": "4139a15bf9ecafd97ea6c52e9b782bbf6b8c3df1",
+  "geodat2srs_commit": "368e4b324bb4b8c90da93d1b8429bd0af337dfda",
+  "invalid_trailing_tokens_removed": 10,
+  "geosite_generation_mode": "all parsed source categories"
+}
